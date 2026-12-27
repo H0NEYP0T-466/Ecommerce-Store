@@ -1,4 +1,6 @@
-# Ecommerce-Store — Hamid Cloth House
+<h1 align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="Ecommerce-Store — Hamid Cloth House apparel storefront">
+</h1>
 
 <p align="center">
   <!-- Core -->

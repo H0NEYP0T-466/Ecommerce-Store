@@ -1,20 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d"><title id="t">Ecommerce-Store</title><desc id="d">A restrained fashion editorial showing an ivory kurta on a charcoal textile.</desc>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5f1e9"/><stop offset="1" stop-color="#dfd8cd"/></linearGradient><linearGradient id="cloth" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#faf5e7"/><stop offset=".48" stop-color="#d8cdb9"/><stop offset=".74" stop-color="#f7eedd"/><stop offset="1" stop-color="#b7aa94"/></linearGradient><linearGradient id="back" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#1f2322"/><stop offset=".59" stop-color="#464b47"/><stop offset="1" stop-color="#171b1a"/></linearGradient><clipPath id="c"><rect width="1200" height="300" rx="12"/></clipPath></defs>
-<rect width="1200" height="300" rx="12" fill="url(#bg)"/>
-<g clip-path="url(#c)">
-<path d="M709 0H1200V300H641Z" fill="url(#back)"/>
-<path d="M715 -10Q805 48 736 150T729 300M799 -10Q898 80 832 160T841 310M1138 -4Q1042 91 1112 159T1156 298" fill="none" stroke="#77796d" stroke-width="46" opacity=".15"/>
-<g transform="translate(954 148) rotate(-11)">
-<path d="M0 -98V-112Q0-128 13-128Q25-128 25-115Q25-103 10-101L-119-42Q-126-34-113-30H113Q126-34 119-42L10-101" stroke="#b4a48a" stroke-width="4" fill="none" stroke-linejoin="round"/>
-<path d="M-34 -84L-77 -68 -147 -33 -127 52 -87 41 -73 4 -66 157H67L73 4 87 41 127 52 147 -33 77 -68 34 -84Z" fill="#0c0f0e" opacity=".45" transform="translate(8 12)"/>
-<path d="M-34 -84L-77 -68 -147 -33 -127 52 -87 41 -73 4 -66 157H67L73 4 87 41 127 52 147 -33 77 -68 34 -84Z" fill="url(#cloth)" stroke="#a99d89" stroke-width="1.2"/>
-<path d="M-33 -84L-31 -110Q0-99 31-110L33 -84 0-66Z" fill="#ded3be" stroke="#9f927e" stroke-width="1.7"/>
-<path d="M0 -67V28H15V-75M-77 -68L-73 4M77 -68L73 4M-130 39L-90 28M130 39L90 28" fill="none" stroke="#8f8678" stroke-width="1.5"/>
-<g fill="#aa9881" stroke="#f7eedc" stroke-width=".7"><circle cx="7" cy="-46" r="2.3"/><circle cx="7" cy="-21" r="2.3"/><circle cx="7" cy="4" r="2.3"/></g>
-<path d="M-53 5Q-36 39-47 93M56 15Q30 78 48 144M-22 75Q-11 108-21 145" fill="none" stroke="#bbaa91" stroke-width="5" opacity=".45" stroke-linecap="round"/>
-<path d="M-62 142H63M-56 -73L-77 -62 -137 -33" stroke="#fff9ec" stroke-width="2" opacity=".85" fill="none"/>
-</g></g>
-<text x="57" y="125" fill="#272b29" font-family="Georgia,serif" font-weight="bold" font-size="69" letter-spacing="-3">Ecommerce</text>
-<text x="57" y="198" fill="#272b29" font-family="Georgia,serif" font-weight="bold" font-size="69" letter-spacing="-3">Store</text>
-<text x="62" y="243" fill="#5e6058" font-family="Arial,sans-serif" font-size="29">Hamid Cloth House</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Hamid Cloth House — Ecommerce Store</title>
+  <desc id="d">A monochrome shopping bag with a stitched monogram and a stack of patterned fabrics.</desc>
+  <defs>
+    <pattern id="weave" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path fill="#cccac6" d="M0 0h22v22H0z"/>
+      <path fill="none" stroke="#242424" stroke-width="4" d="M0 11L11 0l11 11-11 11z"/>
+    </pattern>
+  </defs>
+  <path fill="#f5f4f0" d="M0 0h1200v300H0z"/>
+  <g fill="#161616">
+    <text x="46" y="146" font-family="Georgia, serif" font-size="65" letter-spacing="-2">Hamid Cloth House</text>
+    <text x="51" y="201" font-family="Arial, sans-serif" font-size="24" letter-spacing="7">ECOMMERCE STORE</text>
+    <path d="M824 81h247l24 186H800z"/>
+  </g>
+  <path d="M868 95V77a79 54 0 0 1 158 0v18" stroke="#161616" stroke-width="8" fill="none"/>
+  <path d="M840 94h216l22 160H818z" stroke="#eee" stroke-dasharray="6 5" fill="none"/>
+  <text x="949" y="194" font-family="Georgia, serif" font-size="61" fill="#f5f4f0" text-anchor="middle">HCH</text>
+  <g transform="translate(-22 0)" stroke="#161616" stroke-width="4">
+    <rect x="686" y="227" width="193" height="38" rx="19" fill="#bbb"/>
+    <rect x="699" y="191" width="173" height="36" rx="18" fill="#fff"/>
+    <rect x="679" y="147" width="198" height="44" rx="22" fill="url(#weave)"/>
+    <path fill="none" d="M686 247h161m-11-38h36"/>
+  </g>
 </svg>
